@@ -14,12 +14,12 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          repository: ketanbj/open-modality-trust
+          repository: armoriq0/open-modality-trust
           ref: 3f416076bd28ee8f968a8bca9a3e5241302dc8d9
           path: _shared
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          repository: ketanbj/openast
+          repository: armoriq0/openast
           ref: d30e6c05c8b95f223fb19ea44b00895de1577033
           path: _sight
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065

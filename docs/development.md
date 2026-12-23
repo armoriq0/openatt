@@ -14,7 +14,7 @@ All commands below run from **this repository root**, after activating a Python
 If the umbrella is missing from a standalone checkout, obtain its source first:
 
 ```sh
-git clone https://github.com/ketanbj/open-modality-trust.git ../open-modality-trust
+git clone https://github.com/armoriq0/open-modality-trust.git ../open-modality-trust
 ```
 
 Skip that clone if the sibling directory already exists. Then:

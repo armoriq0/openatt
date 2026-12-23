@@ -10,7 +10,7 @@ A signed contact/pattern report acquired for one interaction must not satisfy a 
 
 ## Proposed change
 
-Add a versioned conformance profile aligned with the [umbrella RFC](https://github.com/ketanbj/open-modality-trust/blob/research/context-bound-handoff-20261208/docs/rfc-context-bound-handoff.md). Use a verifier-issued tactile challenge with its own unpredictable nonce, exact action digest, shared interaction ID and composition profile digest. Bind the full expected challenge and trace to the signed report. Appraise the trace/pattern using the existing tactile validation rules; no new guarantee is inferred from sharing an interaction ID with a visual proof.
+Add a versioned conformance profile aligned with the [umbrella RFC](https://github.com/armoriq0/open-modality-trust/blob/main/docs/rfc-context-bound-handoff.md). Use a verifier-issued tactile challenge with its own unpredictable nonce, exact action digest, shared interaction ID and composition profile digest. Bind the full expected challenge and trace to the signed report. Appraise the trace/pattern using the existing tactile validation rules; no new guarantee is inferred from sharing an interaction ID with a visual proof.
 
 Keep the single-modality profile intact; introduce explicit versioning if the current signed envelope cannot represent the extra binding. Separate owner authorization from the observation. The shared verifier determines whether both modality legs and the grant permit one atomic local receipt.
 
