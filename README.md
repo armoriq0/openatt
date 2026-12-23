@@ -31,7 +31,7 @@ checkout. If you cloned this repository independently, place the umbrella beside
 it, or pass its core path explicitly. Skip the following clone if it already exists:
 
 ```sh
-git clone https://github.com/ketanbj/open-modality-trust.git ../open-modality-trust
+git clone https://github.com/armoriq0/open-modality-trust.git ../open-modality-trust
 ```
 
 Then, from **this repository root**:
